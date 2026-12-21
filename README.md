@@ -9,6 +9,7 @@ Je reprends des applications en production, j'industrialise des POC et je migre 
 
 - **Migration Symfony 7** et audit de dette technique : [services.l4w.fr/migration-symfony-7](https://services.l4w.fr/migration-symfony-7/?utm_source=github&utm_medium=profil)
 - **Renfort NestJS / TypeScript** sur une équipe produit : [services.l4w.fr/freelance-nestjs-typescript](https://services.l4w.fr/freelance-nestjs-typescript/?utm_source=github&utm_medium=profil)
+- **IA locale sécurisée** : un LLM installé sur vos serveurs, sans envoyer vos données en ligne : [services.l4w.fr/ia-locale](https://services.l4w.fr/ia-locale/?utm_source=github&utm_medium=profil)
 - **Paiement en ligne**, 3-D Secure 2.x, tokenisation, PCI-DSS : [services.l4w.fr/paiement-en-ligne-3d-secure](https://services.l4w.fr/paiement-en-ligne-3d-secure/?utm_source=github&utm_medium=profil)
 
 ## Quelques résultats
